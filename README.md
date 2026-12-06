@@ -39,7 +39,7 @@
 ### Hey! I'm Gopalakrishnan 👨‍💻
 
 - 🎓 I'm an Information Technology student.
-- 💻 Interested in Web Development.
+- 💻 Interested in Full Stack Development.
 - ☕ Currently learning Java Programming.
 - 🌱 Exploring HTML, CSS and JavaScript.
 - 🚀 Interested in building creative projects.
@@ -178,7 +178,7 @@
 ---
 <!-- ===================== CONNECT ===================== -->
 
-<h2 align="center">💌 Let's Connect</h2>
+<h2 align="center"> Let's Connect</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gopala-krishnan-k-35386b352">
@@ -199,7 +199,7 @@
 
 <!-- ===================== QUOTE ===================== -->
 
-<h2 align="center">🌷 Developer Mindset</h2>
+<h2 align="center"> Developer Mindset</h2>
 
 <div align="center">
 
@@ -215,7 +215,7 @@
 
 <div align="center">
 
-  <h3>💖 Thanks for visiting my GitHub profile!</h3>
+  <h3> Thanks for visiting my GitHub profile!</h3>
 
   <p>Keep Learning | Keep Building | Keep Growing 🚀</p>
 
