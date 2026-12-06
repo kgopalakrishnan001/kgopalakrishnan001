@@ -10,7 +10,7 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=GOPALA%20KRISHNAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20Java%20Learner&descAlignY=58&descSize=18" width="100%" alt="Pink profile banner"/>
   </picture>
 
-  <h1>Hey there, I'm GOPALA KRISHNAN 👋</h1>
+  <h1>Hey there, I'm GOPALA KRISHNAN K</h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Web+Developer+%F0%9F%92%BB;Java+Learner+%E2%98%95;Passionate+about+Technology+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B8" alt="Typing SVG"/>
 
